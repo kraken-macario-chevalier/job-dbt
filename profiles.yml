@@ -1,0 +1,7 @@
+kraken_stations:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: kraken.duckdb
+      threads: 1

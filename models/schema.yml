@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stations_fill
+    columns:
+      - name: station_id
+        data_tests: [unique, not_null]
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["ok", "empty", "full"]

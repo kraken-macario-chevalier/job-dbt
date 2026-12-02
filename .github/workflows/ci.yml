@@ -1,0 +1,12 @@
+name: kraken
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+  packages: write
+jobs:
+  kraken:
+    uses: kraken-macario-chevalier/kraken/.github/workflows/kraken.yml@main
+    secrets:
+      KRAKEN_DEPLOY_KEY: ${{ secrets.KRAKEN_DEPLOY_KEY }}
